@@ -1,10 +1,12 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET" />
     <application
-        android:allowBackup="false"
-        android:label="패도 문파"
-        android:theme="@style/AppTheme"
-        android:usesCleartextTraffic="false">
+    android:allowBackup="false"
+    android:label="패도 문파"
+    android:theme="@style/AppTheme"
+    android:icon="@mipmap/ic_launcher"
+    android:roundIcon="@mipmap/ic_launcher_round"
+    android:usesCleartextTraffic="false">
         <activity
             android:name=".MainActivity"
             android:exported="true"
